@@ -94,6 +94,9 @@ steam
 nodejs
 npm
 
+# Dev tools
+github-cli
+
 # Misc
 cmake
 fuse2
