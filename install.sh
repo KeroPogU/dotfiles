@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-DOTFILES_REPO="https://github.com/niovaska/dotfiles"
+DOTFILES_REPO="https://github.com/KeroPogU/dotfiles"
 DOTFILES_DIR="$HOME/dotfiles"
 
 echo "==> Starting dotfiles install"
@@ -51,7 +51,10 @@ echo "==> Stowing configs"
 if ! command -v stow &>/dev/null; then
     yay -S --needed --noconfirm stow
 fi
-stow -d "$DOTFILES_DIR" -t "$HOME" config
+# --adopt moves any existing files into the repo before symlinking, avoiding conflicts
+stow --adopt -d "$DOTFILES_DIR" -t "$HOME" config
+# restore repo state in case --adopt pulled in local differences
+git -C "$DOTFILES_DIR" restore .
 
 # --- systemd services ---
 echo "==> Enabling services"

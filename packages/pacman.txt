@@ -73,6 +73,11 @@ gst-plugins-ugly
 grim
 slurp
 fastfetch
+wl-clipboard
+playerctl
+bc
+fuzzel
+wtype
 
 # Networking & System
 openssh

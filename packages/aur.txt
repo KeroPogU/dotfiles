@@ -26,3 +26,6 @@ opentabletdriver
 
 # Audio
 easyeffects
+
+# Utilities
+hyprpicker
