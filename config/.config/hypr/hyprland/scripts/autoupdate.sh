@@ -1,0 +1,2 @@
+yay -Syu --noconfirm
+

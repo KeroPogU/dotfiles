@@ -1,0 +1,12 @@
+
+//@theme "/usr/share/rofi/themes/DarkBlue.rasi"
+
+//@theme "/usr/share/rofi/themes/sidebar-v2.rasi"
+
+//@theme "/usr/share/rofi/themes/dmenu.rasi"
+
+//@theme "/usr/share/rofi/themes/gruvbox-dark-hard.rasi"
+
+//@theme "/home/niko/.config/rofi/themes/windows11-list.rasi"
+
+@theme "/usr/share/rofi/themes/gruvbox-dark-hard.rasi"

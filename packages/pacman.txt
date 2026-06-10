@@ -1,0 +1,101 @@
+# Core
+git
+base-devel
+sudo
+wget
+flatpak
+
+# Hyprland & Wayland
+hyprland
+hyprpaper
+hyprshot
+xdg-desktop-portal-hyprland
+xdg-utils
+uwsm
+qt5-wayland
+qt6-wayland
+qt6ct
+qt6-virtualkeyboard
+
+# Audio
+pipewire
+pipewire-alsa
+pipewire-jack
+pipewire-pulse
+wireplumber
+libpulse
+pavucontrol
+qpwgraph
+
+# Fonts
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+ttf-dejavu
+ttf-jetbrains-mono-nerd
+ttf-liberation
+
+# Terminal & Shell
+kitty
+fish
+starship
+neovim
+btop
+htop
+eza
+nano
+vim
+
+# Display & Theming
+sddm
+plymouth
+xsettingsd
+rofi
+dunst
+mangohud
+gamescope
+
+# KDE / Qt apps
+dolphin
+ark
+gwenview
+kate
+ffmpegthumbs
+
+# Media
+mpv
+obs-studio
+gst-libav
+gst-plugin-pipewire
+gst-plugins-ugly
+
+# Screenshots & Utilities
+grim
+slurp
+fastfetch
+
+# Networking & System
+openssh
+ufw
+bluez
+bluez-utils
+cups
+cups-pk-helper
+system-config-printer
+smartmontools
+snapper
+btrfs-progs
+zram-generator
+
+# Gaming
+steam
+
+# Node
+nodejs
+npm
+
+# Misc
+cmake
+fuse2
+gparted
+7zip

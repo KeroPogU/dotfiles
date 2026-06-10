@@ -1,0 +1,28 @@
+# AUR packages (installed via yay)
+
+# Cursor
+bibata-cursor-theme-bin
+
+# Browser
+brave-bin
+
+# Discord
+vesktop-bin
+
+# Theming
+python-pywal16
+wpgtk
+qt6gtk2
+
+# Display
+polkit-kde-agent
+plasma-workspace
+
+# Boot
+plymouth-theme-cuts-alt-git
+
+# Tablet
+opentabletdriver
+
+# Audio
+easyeffects

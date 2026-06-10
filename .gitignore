@@ -1,0 +1,18 @@
+# Vesktop — session data and runtime files
+config/.config/vesktop/sessionData/
+config/.config/vesktop/Crashpad/
+config/.config/vesktop/SingletonCookie
+config/.config/vesktop/SingletonLock
+config/.config/vesktop/SingletonSocket
+config/.config/vesktop/state.json
+
+# OBS — logs and profiler data
+config/.config/obs-studio/logs/
+config/.config/obs-studio/profiler_data/
+config/.config/obs-studio/plugin_manager/
+
+# pywal — generated at runtime
+config/.config/wal/
+
+# OpenTabletDriver — logs
+config/.config/OpenTabletDriver/Logs/

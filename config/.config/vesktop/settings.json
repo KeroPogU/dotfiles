@@ -1,0 +1,10 @@
+{
+    "discordBranch": "stable",
+    "minimizeToTray": false,
+    "arRPC": true,
+    "splashColor": "rgb(246, 246, 247)",
+    "splashBackground": "rgb(34, 38, 31)",
+    "audio": {
+        "workaround": false
+    }
+}
