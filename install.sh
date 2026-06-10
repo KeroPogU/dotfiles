@@ -56,6 +56,10 @@ stow --adopt -d "$DOTFILES_DIR" -t "$HOME" config
 # restore repo state in case --adopt pulled in local differences
 git -C "$DOTFILES_DIR" restore .
 
+# --- default shell ---
+echo "==> Setting fish as default shell"
+chsh -s /usr/bin/fish
+
 # --- systemd services ---
 echo "==> Enabling services"
 sudo systemctl enable --now bluetooth
